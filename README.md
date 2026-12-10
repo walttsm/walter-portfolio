@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Walter's portfolio
 
-## Getting Started
+Welcome to the code repo for my portfolio! Feel free to browse around the files.
 
-First, run the development server:
+## Goals
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This project was created with 3 main goals in mind:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1. Provide information on my projects, work, and identity.
+2. Practice programming myself
+3. Experiment with frontend inspirations
+4. Serve as a showcase of myself on the internet (after publishing)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Inspiration
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The main inspiration and final design is to draw inspiration from persona games, the simple, yet beautiful
+UI, with strong colors and distinct aesthetic is what I'm looking for. 
 
-## Learn More
+Of course, the idea is not to infringe any copyrights, just draw inspiration, since the games have had a 
+great impact on who I am, and also taught me a lot.
 
-To learn more about Next.js, take a look at the following resources:
+## Technologies
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. React.js
+2. Next.js
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+More soon...
 
-## Deploy on Vercel
+## Running the project
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Clone this project
+2. run `npm install`
+3. `npm run dev` or `npm run build` and then `npm run start`
+4. Look into localhost:3000 or a different port number if you changed your default port or if :3000 is already occupied.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## AI usage
+
+As of current software development state, I am using AI to help in the process of developing this site, however the goal is to use it responsibly, to teach me and provide assistance when I am unsure on how to proceed.
+
+The main tasks I have assigned AI with up to now it guiding me on the tasks to be done, creating milestones, issues and descriptions.
+
+## Ending
+
+Feel free to browse and to look into my other repositories. Look into open issues and milestones.
